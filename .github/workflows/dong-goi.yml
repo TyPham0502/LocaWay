@@ -1,0 +1,50 @@
+# Tự đóng gói khi đẩy nhãn phiên bản, ví dụ v1.0.0. Kết quả nằm ở bản nháp trong mục Releases; xem lại rồi mới bấm công khai.
+name: Đóng gói
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dùng Xcode mới nhất có trên máy
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)" && xcodebuild -version
+      - run: ./scripts/dong-goi.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac
+          path: dist/*
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: SetupWindows
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable && cargo test --locked && cargo build --release --locked
+      - run: mkdir -p ../dist && cp target/release/locaway-setup.exe ../dist/LocaWay-Setup-Windows.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: dist/*
+  nhap:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [mac, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - run: python3 scripts/gom-bo-cai.py
+      - run: gh release create "$GITHUB_REF_NAME" dist/tai-len/*.zip dist/tai-len/*.ipa dist/tai-len/SHA256.txt --draft --title "LocaWay $GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

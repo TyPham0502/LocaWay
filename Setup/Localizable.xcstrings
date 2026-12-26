@@ -1,0 +1,1131 @@
+{
+  "sourceLanguage": "vi",
+  "strings": {
+    "Đang chờ, xong sẽ tự chuyển bước.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ, xong sẽ tự chuyển bước."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting. The next step appears automatically."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待，完成后会自动进入下一步。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待機中です。完了すると自動で次に進みます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대기 중입니다. 완료되면 자동으로 다음 단계로 넘어갑니다."
+          }
+        }
+      }
+    },
+    "Thử lại": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử lại"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再試行"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 시도"
+          }
+        }
+      }
+    },
+    "Đóng": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫기"
+          }
+        }
+      }
+    },
+    "Cắm iPhone vào Mac": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cắm iPhone vào Mac"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect Your iPhone to the Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将 iPhone 连接到 Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneをMacに接続"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone을 Mac에 연결하세요"
+          }
+        }
+      }
+    },
+    "Chỉ cắm một iPhone": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ cắm một iPhone"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect Only One iPhone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请只连接一部 iPhone"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneは1台だけ接続してください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone을 한 대만 연결하세요"
+          }
+        }
+      }
+    },
+    "Cho iPhone tin cậy máy Mac này": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho iPhone tin cậy máy Mac này"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trust This Mac on Your iPhone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 iPhone 信任这台 Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneでこのMacを信頼"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 이 Mac을 신뢰하세요"
+          }
+        }
+      }
+    },
+    "iPhone cần cập nhật": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone cần cập nhật"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Needs an Update"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 需要更新"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのアップデートが必要です"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 업데이트 필요"
+          }
+        }
+      }
+    },
+    "Bật Chế độ nhà phát triển": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật Chế độ nhà phát triển"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On Developer Mode"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开开发者模式"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デベロッパモードをオンにする"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 모드 켜기"
+          }
+        }
+      }
+    },
+    "iPhone chưa có LocaWay": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone chưa có LocaWay"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay Isn’t on This iPhone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 上没有 LocaWay"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneにLocaWayがありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에 LocaWay가 없습니다"
+          }
+        }
+      }
+    },
+    "Đang ghép đôi…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang ghép đôi…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pairing…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在配对…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ペアリング中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "페어링 중…"
+          }
+        }
+      }
+    },
+    "Mở LocaWay trên iPhone": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở LocaWay trên iPhone"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open LocaWay on Your iPhone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 iPhone 上打开 LocaWay"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneでLocaWayを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 LocaWay를 여세요"
+          }
+        }
+      }
+    },
+    "Đã ghép đôi xong": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ghép đôi xong"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pairing Complete"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配对完成"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ペアリング完了"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "페어링 완료"
+          }
+        }
+      }
+    },
+    "Chưa ghép đôi được": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa ghép đôi được"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Pair"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法配对"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ペアリングできませんでした"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "페어링하지 못했습니다"
+          }
+        }
+      }
+    },
+    "Dùng cáp truyền được dữ liệu và mở khóa iPhone.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng cáp truyền được dữ liệu và mở khóa iPhone."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use a cable that carries data, and unlock the iPhone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请使用可传输数据的线缆，并解锁 iPhone。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データ通信に対応したケーブルを使い、iPhoneのロックを解除してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터 전송이 가능한 케이블을 사용하고 iPhone의 잠금을 해제하세요."
+          }
+        }
+      }
+    },
+    "Hãy rút bớt, để lại iPhone muốn dùng LocaWay.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy rút bớt, để lại iPhone muốn dùng LocaWay."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unplug the others and keep the iPhone you want to use with LocaWay."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请拔掉其他设备，只保留要使用 LocaWay 的 iPhone。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWayを使うiPhoneだけを残し、ほかは取り外してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay를 사용할 iPhone만 남기고 나머지는 분리하세요."
+          }
+        }
+      }
+    },
+    "Bước này chỉ cần làm một lần với mỗi máy Mac.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bước này chỉ cần làm một lần với mỗi máy Mac."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You only need to do this once per Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每台 Mac 只需执行一次。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この手順はMacごとに1回だけ必要です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 단계는 Mac마다 한 번만 하면 됩니다."
+          }
+        }
+      }
+    },
+    "iPhone đang chạy iOS %@. LocaWay cần iOS 17.4 trở lên.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone đang chạy iOS %@. LocaWay cần iOS 17.4 trở lên."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This iPhone runs iOS %@. LocaWay needs iOS 17.4 or later."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 iPhone 运行 iOS %@。LocaWay 需要 iOS 17.4 或更高版本。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このiPhoneはiOS %@です。LocaWayにはiOS 17.4以降が必要です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 iPhone은 iOS %@을(를) 실행 중입니다. LocaWay는 iOS 17.4 이상이 필요합니다."
+          }
+        }
+      }
+    },
+    "iOS yêu cầu bật mục này thì LocaWay mới đổi được vị trí.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS yêu cầu bật mục này thì LocaWay mới đổi được vị trí."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS requires this before LocaWay can change the location."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 要求先打开此选项，LocaWay 才能更改位置。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWayが位置を変更するには、iOSでこの設定が必要です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay가 위치를 변경하려면 iOS에서 이 항목을 켜야 합니다."
+          }
+        }
+      }
+    },
+    "Hãy cài LocaWay trên iPhone rồi quay lại đây.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy cài LocaWay trên iPhone rồi quay lại đây."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install LocaWay on the iPhone, then come back here."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在 iPhone 上安装 LocaWay，然后返回此处。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneにLocaWayをインストールしてから、ここに戻ってください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에 LocaWay를 설치한 후 여기로 돌아오세요."
+          }
+        }
+      }
+    },
+    "LocaWay sẽ nhận khóa ghép đôi ngay khi được mở.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay sẽ nhận khóa ghép đôi ngay khi được mở."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay picks up the pairing key as soon as it opens."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay 打开后会立即接收配对密钥。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWayを開くとすぐにペアリングキーを受け取ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay를 열면 바로 페어링 키를 받습니다."
+          }
+        }
+      }
+    },
+    "Bạn rút cáp được rồi. Làm tiếp các bước còn lại trên iPhone.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn rút cáp được rồi. Làm tiếp các bước còn lại trên iPhone."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can unplug the cable. Finish the remaining steps on the iPhone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以拔掉线缆了。请在 iPhone 上完成其余步骤。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ケーブルを抜いてもかまいません。残りの手順をiPhoneで完了してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이제 케이블을 분리해도 됩니다. iPhone에서 나머지 단계를 완료하세요."
+          }
+        }
+      }
+    },
+    "Hãy mở khóa iPhone, kiểm tra cáp rồi thử lại.\n%@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy mở khóa iPhone, kiểm tra cáp rồi thử lại.\n%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock the iPhone, check the cable, and try again.\n%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请解锁 iPhone，检查线缆后重试。\n%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのロックを解除し、ケーブルを確認してから再試行してください。\n%@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone의 잠금을 해제하고 케이블을 확인한 후 다시 시도하세요.\n%@"
+          }
+        }
+      }
+    },
+    "Mở khóa iPhone.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở khóa iPhone."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock the iPhone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解锁 iPhone。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのロックを解除します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone의 잠금을 해제하세요."
+          }
+        }
+      }
+    },
+    "Khi iPhone hỏi, chọn Tin cậy và nhập mật mã.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi iPhone hỏi, chọn Tin cậy và nhập mật mã."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When the iPhone asks, tap Trust and enter your passcode."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 询问时，轻点“信任”并输入密码。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneに確認が表示されたら「信頼」をタップし、パスコードを入力します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 물으면 ‘신뢰’를 탭하고 암호를 입력하세요."
+          }
+        }
+      }
+    },
+    "Nếu iPhone không hỏi, mở Finder trên Mac, chọn iPhone ở cột bên trái rồi bấm Tin cậy.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nếu iPhone không hỏi, mở Finder trên Mac, chọn iPhone ở cột bên trái rồi bấm Tin cậy."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If it doesn’t ask, open Finder on the Mac, select the iPhone in the sidebar, and click Trust."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果未询问，请在 Mac 上打开访达，在边栏中选择 iPhone，然后点按“信任”。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示されない場合は、MacでFinderを開き、サイドバーでiPhoneを選択して「信頼」をクリックします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "묻지 않으면 Mac에서 Finder를 열고 사이드바에서 iPhone을 선택한 다음 ‘신뢰’를 클릭하세요."
+          }
+        }
+      }
+    },
+    "Trên iPhone, mở Cài đặt > Quyền riêng tư & Bảo mật > Chế độ nhà phát triển.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trên iPhone, mở Cài đặt > Quyền riêng tư & Bảo mật > Chế độ nhà phát triển."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the iPhone, open Settings > Privacy & Security > Developer Mode."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 iPhone 上打开“设置”>“隐私与安全性”>“开发者模式”。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneで「設定」>「プライバシーとセキュリティ」>「デベロッパモード」を開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 설정 > 개인정보 보호 및 보안 > 개발자 모드를 여세요."
+          }
+        }
+      }
+    },
+    "Bật lên rồi khởi động lại iPhone khi được hỏi.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật lên rồi khởi động lại iPhone khi được hỏi."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn it on, then restart the iPhone when asked."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开后，按提示重新启动 iPhone。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オンにして、表示されたらiPhoneを再起動します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "켠 다음 요청이 나타나면 iPhone을 재시동하세요."
+          }
+        }
+      }
+    },
+    "Mở khóa iPhone và xác nhận bật.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở khóa iPhone và xác nhận bật."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock the iPhone and confirm."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解锁 iPhone 并确认打开。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのロックを解除し、オンにすることを確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone의 잠금을 해제하고 켜기를 확인하세요."
+          }
+        }
+      }
+    },
+    "Bản LocaWay trên iPhone đã cũ. Hãy cập nhật app rồi thử lại.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản LocaWay trên iPhone đã cũ. Hãy cập nhật app rồi thử lại."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LocaWay on this iPhone is out of date. Update it and try again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 上的 LocaWay 版本过旧。请更新后重试。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのLocaWayが古いバージョンです。アップデートしてから再試行してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone의 LocaWay가 이전 버전입니다. 업데이트한 후 다시 시도하세요."
+          }
+        }
+      }
+    },
+    "LocaWay Setup": {
+      "shouldTranslate": false
+    },
+    "Ghép đôi lại": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghép đôi lại"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair Again"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新配对"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再ペアリング"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 페어링"
+          }
+        }
+      }
+    },
+    "%@ đã ghép đôi rồi": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ đã ghép đôi rồi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Is Already Paired"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 已配对"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@はペアリング済みです"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@은(는) 이미 페어링됨"
+          }
+        }
+      }
+    },
+    "Giữ iPhone mở khóa và đừng rút cáp.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ iPhone mở khóa và đừng rút cáp."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the iPhone unlocked and don’t unplug the cable."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请保持 iPhone 解锁，不要拔掉线缆。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneのロックを解除したまま、ケーブルを抜かないでください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone의 잠금을 해제한 상태로 두고 케이블을 분리하지 마세요."
+          }
+        }
+      }
+    },
+    "Bạn chỉ cần mở LocaWay trên iPhone. Hãy ghép lại nếu bạn vừa đổi mật mã iPhone hoặc LocaWay báo cần ghép đôi lại.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn chỉ cần mở LocaWay trên iPhone. Hãy ghép lại nếu bạn vừa đổi mật mã iPhone hoặc LocaWay báo cần ghép đôi lại."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Just open LocaWay on the iPhone. Pair again if you changed the iPhone passcode or LocaWay asks you to pair again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只需在 iPhone 上打开 LocaWay。如果更改过 iPhone 密码，或 LocaWay 提示重新配对，请重新配对。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneでLocaWayを開くだけです。パスコードを変更した場合や、LocaWayに再ペアリングを求められた場合は、もう一度ペアリングしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone에서 LocaWay를 열기만 하면 됩니다. iPhone 암호를 변경했거나 LocaWay가 다시 페어링하라고 하면 다시 페어링하세요."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

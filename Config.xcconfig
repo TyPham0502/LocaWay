@@ -1,0 +1,6 @@
+// Mã app và tài khoản ký. Đừng sửa ở đây: tạo tệp Local.xcconfig cạnh tệp này rồi ghi đè hai dòng dưới.
+// Tệp cai-dat.command tự tạo Local.xcconfig giúp bạn. Mỗi tài khoản Apple phải dùng một mã app riêng.
+LOCAWAY_ID = app.locaway
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

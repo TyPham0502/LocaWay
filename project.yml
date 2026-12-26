@@ -1,0 +1,161 @@
+name: LocaWay
+options:
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "17.4"
+# Mã app và tài khoản ký nằm trong Config.xcconfig.
+configFiles:
+  Debug: Config.xcconfig
+  Release: Config.xcconfig
+settings:
+  base:
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    SWIFT_EMIT_LOC_STRINGS: YES
+targets:
+  LocaWay:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    dependencies:
+      # Tải bằng scripts/fetch-idevice.sh.
+      - framework: Vendor/IDevice.xcframework
+        embed: false
+      - target: LocaWayTunnel
+    entitlements:
+      path: App/LocaWay.entitlements
+      properties:
+        com.apple.developer.networking.networkextension: [packet-tunnel-provider]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(LOCAWAY_ID)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: LocaWay
+        # Máy dùng ngôn ngữ app không có thì hiện tiếng Anh.
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, vi, zh-Hans, ja, ko]
+        UIPrefersShowingLanguageSettings: true
+        UILaunchScreen: {}
+        # Để LocaWay Setup trên Mac đưa được khóa ghép đôi vào app mà không cần Xcode.
+        UIFileSharingEnabled: true
+        UIBackgroundModes: [location]
+        # Để app Phím tắt mở lại LocaWay sau khi bật tắt Chế độ máy bay.
+        CFBundleURLTypes:
+          - CFBundleURLName: locaway
+            CFBundleURLSchemes: [locaway]
+        # Bản dịch của hai câu này nằm trong App/InfoPlist.xcstrings.
+        NSLocationWhenInUseUsageDescription: Used to show the location your iPhone reports, measure the distance to places you search for, and keep the connection while the app runs in the background.
+        NSLocalNetworkUsageDescription: Used to connect to the developer service on this iPhone.
+        NSBonjourServices: [_remotepairing._tcp, _remotepairing-pairable-host._tcp]
+  # Bản Lite cho Apple ID miễn phí: không có VPN bên trong, người dùng bật VPN bằng app WireGuard. Xem Lite/.
+  LocaWayLite:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes: [LoopbackVPN.swift, LocaWay.entitlements, Info.plist]
+      - path: Lite
+        excludes: [Info.plist]
+      - Shared
+    dependencies:
+      - framework: Vendor/IDevice.xcframework
+        embed: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(LOCAWAY_ID).lite
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) LITE
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Lite/Info.plist
+      properties:
+        CFBundleDisplayName: LocaWay Lite
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, vi, zh-Hans, ja, ko]
+        UIPrefersShowingLanguageSettings: true
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        UIBackgroundModes: [location]
+        NSLocationWhenInUseUsageDescription: Used to show the location your iPhone reports, measure the distance to places you search for, and keep the connection while the app runs in the background.
+        NSLocalNetworkUsageDescription: Used to connect to the developer service on this iPhone.
+        NSBonjourServices: [_remotepairing._tcp, _remotepairing-pairable-host._tcp]
+  LocaWayTunnel:
+    type: app-extension
+    platform: iOS
+    sources: [Tunnel, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(LOCAWAY_ID).tunnel
+        TARGETED_DEVICE_FAMILY: "1"
+    entitlements:
+      path: Tunnel/Tunnel.entitlements
+      properties:
+        com.apple.developer.networking.networkextension: [packet-tunnel-provider]
+    info:
+      path: Tunnel/Info.plist
+      properties:
+        CFBundleDisplayName: LocaWay VPN
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.networkextension.packet-tunnel
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PacketTunnelProvider
+  LocaWaySetup:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources: [Setup, Shared/PairingHandoff.swift]
+    dependencies:
+      - framework: Vendor/IDevice.xcframework
+        embed: false
+      - sdk: SystemConfiguration.framework
+      - sdk: Security.framework
+      - sdk: IOKit.framework
+      - sdk: libc++.tbd
+      - sdk: libiconv.tbd
+      - sdk: libresolv.tbd
+    settings:
+      base:
+        PRODUCT_NAME: LocaWay Setup
+        PRODUCT_MODULE_NAME: LocaWaySetup
+        PRODUCT_BUNDLE_IDENTIFIER: $(LOCAWAY_ID).setup
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_HARDENED_RUNTIME: true
+    info:
+      path: Setup/Info.plist
+      properties:
+        CFBundleDisplayName: LocaWay Setup
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, vi, zh-Hans, ja, ko]
+  LocaWayTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests, Lite/Blake2s.swift, Lite/WireGuardPeer.swift]
+    dependencies:
+      - target: LocaWay
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: $(LOCAWAY_ID).tests
+schemes:
+  LocaWayLite:
+    build:
+      targets:
+        LocaWayLite: all
+  LocaWaySetup:
+    build:
+      targets:
+        LocaWaySetup: all
+  LocaWay:
+    build:
+      targets:
+        LocaWay: all
+    test:
+      targets: [LocaWayTests]
+      language: vi
+      region: VN

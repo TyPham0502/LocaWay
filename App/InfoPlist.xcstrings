@@ -1,0 +1,76 @@
+{
+  "sourceLanguage": "vi",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng để kết nối tới dịch vụ nhà phát triển trên chính iPhone này."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to connect to the developer service on this iPhone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于连接此 iPhone 上的开发者服务。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このiPhone上のデベロッパサービスへの接続に使用します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 iPhone의 개발자 서비스에 연결하는 데 사용됩니다."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng để hiện vị trí iPhone đang báo, tính khoảng cách tới nơi bạn tìm, và giữ kết nối khi app chạy nền."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to show the location your iPhone reports, measure the distance to places you search for, and keep the connection while the app runs in the background."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于显示 iPhone 报告的位置、计算与所搜索地点的距离，并在 App 后台运行时保持连接。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneが通知している位置の表示、検索した場所までの距離の計算、バックグラウンドでの接続維持に使用します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone이 보고하는 위치를 표시하고, 검색한 장소까지의 거리를 계산하며, 앱이 백그라운드에서 실행될 때 연결을 유지하는 데 사용됩니다."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

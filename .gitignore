@@ -1,0 +1,18 @@
+Vendor/
+build/
+build-sim/
+build-mac/
+dist/
+SetupWindows/target/
+*.xcodeproj/
+.DS_Store
+# Tệp ghép đôi là chìa khóa điều khiển iPhone, không bao giờ commit
+*.plist
+!App/Info.plist
+!Tunnel/Info.plist
+!Lite/Info.plist
+!Setup/Info.plist
+*.mobiledevicepairing
+# Mã app và tài khoản ký riêng của từng người
+Local.xcconfig*
+tools/
