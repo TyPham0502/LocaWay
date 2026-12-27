@@ -52,6 +52,8 @@ Computer won't open Sideloadly or LocaWay Setup? See [Your computer blocks the f
 5. Turn it on and choose **Restart**.
 6. Unlock the iPhone. When asked, choose **Turn On** and enter your passcode.
 
+**Developer Mode** isn't listed: connect the iPhone to the computer, unlock it, and open file number 2, **LocaWay Setup**. Wait a few seconds, close the Settings app completely and open it again; the item will appear.
+
 **Open the app and give permissions**
 
 7. Open LocaWay Lite, tap **Allow All**, and choose **Allow** for each question, including **Local Network** if it appears.

@@ -52,6 +52,8 @@ Máy tính chặn không cho mở Sideloadly hoặc LocaWay Setup? Xem [Máy tí
 5. Bật lên, chọn **Khởi động lại**.
 6. Mở khóa iPhone. Khi được hỏi, chọn **Bật** và nhập mật mã.
 
+Không thấy mục **Chế độ nhà phát triển**: cắm iPhone vào máy tính, mở khóa, rồi mở tệp số 2, **LocaWay Setup**. Chờ vài giây, tắt hẳn app Cài đặt rồi mở lại, mục này sẽ hiện ra.
+
 **Mở app và cấp quyền**
 
 7. Mở LocaWay Lite, bấm **Cho phép tất cả**, rồi chọn **Cho phép** ở từng câu hỏi. iPhone hỏi về **Mạng cục bộ** thì cũng cho phép.
