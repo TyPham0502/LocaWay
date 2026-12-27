@@ -14,9 +14,10 @@ find_xcodegen
 "$XCODEGEN" generate
 
 # Bỏ thông tin gỡ lỗi, vì trong đó có đường dẫn thư mục trên máy của người đóng gói.
+# Bỏ qua /Users/runner: đó là máy chủ của GitHub, và thư viện idevice dựng sẵn cũng chứa đường dẫn này.
 clean() {
   xcrun strip -S -x "$1" 2>/dev/null || xcrun strip -S "$1"
-  if LC_ALL=C grep -aqF "$HOME/" "$1"; then
+  if [[ $HOME != /Users/runner ]] && LC_ALL=C grep -aqF "$HOME/" "$1"; then
     echo "CHƯA ĐƯỢC: $(basename "$1") còn đường dẫn riêng trên máy này."
     return 1
   fi
