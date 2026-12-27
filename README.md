@@ -10,6 +10,26 @@ App iPhone đổi vị trí của cả máy: chọn một nơi trên bản đồ
 
 > **Chỉ tải LocaWay ở mục Releases của kho này.** Tệp ghép đôi là chìa khóa điều khiển iPhone của bạn: đừng gửi cho ai, kể cả người tự nhận là hỗ trợ LocaWay.
 
+## Bắt đầu nhanh
+
+Dành cho người dùng Apple ID miễn phí. Lần đầu mất khoảng 15 đến 30 phút.
+
+1. **Tải** `LocaWay-Windows.zip` hoặc `LocaWay-Mac.zip` ở [Releases](../../releases/latest), giải nén.
+2. **Cài app:** cắm iPhone vào máy tính, dùng Sideloadly để cài `1-LocaWay-Lite.ipa`.
+3. **Cho phép app chạy:** trên iPhone, chọn **Tin cậy** Apple ID của bạn và bật **Chế độ nhà phát triển**.
+4. **Ghép đôi:** iOS 17.4 đến 26 thì mở LocaWay Setup trên máy tính; iOS 27 trở lên thì làm ngay trên iPhone.
+5. **Bật VPN:** trong app, bấm **Thêm vào WireGuard**, rồi bật **LocaWay** trong app WireGuard.
+6. **Dùng:** chọn một nơi trên bản đồ, bấm **Đổi vị trí**. Xong thì bấm **Khôi phục**.
+
+Từng bước có giải thích: [hướng dẫn cho người mới](docs/HUONG-DAN.md).
+
+**Bốn điều cần nhớ**
+
+- App hết hạn sau **7 ngày** là bình thường. Cài đè lại bằng đúng Apple ID cũ, **đừng xóa app**.
+- Đang đổi vị trí thì **đừng vuốt tắt LocaWay**, vì iPhone sẽ trở về vị trí thật.
+- Dùng xong nhớ bấm **Khôi phục**, vì chỉ đường, Tìm và cuộc gọi khẩn cấp có thể dùng sai vị trí.
+- Không gửi mật khẩu Apple ID, tệp ghép đôi hay `LocaWay.conf` cho bất kỳ ai.
+
 ## Tải về
 
 Mỗi người chỉ cần tải **một tệp**, ở trang [Releases mới nhất](../../releases/latest):
@@ -42,7 +62,7 @@ AI không mở được link thì gửi thẳng tệp [AGENTS.md](AGENTS.md) cho
 | Tài khoản cần có | Apple Developer trả phí, 99 USD mỗi năm | Apple ID bình thường, miễn phí |
 | Dùng được bao lâu | Khoảng 1 năm rồi cài lại | **7 ngày rồi cài lại** |
 | VPN | Nằm sẵn trong app | Bật trong app WireGuard miễn phí, hoặc VPN khác trả gói tin về máy |
-| Khi chỉ có 4G/5G | Dùng được | Phải có Wi-Fi lúc kết nối |
+| Khi chỉ có 4G/5G | Dùng được; nếu chưa kết nối sẵn lúc có Wi-Fi thì phải bật Chế độ máy bay vài giây | Phải có Wi-Fi lúc kết nối |
 | Đã thử trên máy thật | iOS 26.1 và 27.3 | iOS 26.1 |
 
 Cần iPhone chạy iOS 17.4 trở lên, một máy tính và cáp truyền được dữ liệu.
@@ -89,7 +109,7 @@ Cần [Sideloadly](https://sideloadly.io), phần mềm của bên khác dùng �
 
 1. Tải `LocaWay-Windows.zip` hoặc `LocaWay-Mac.zip` ở [Releases](../../releases/latest) rồi giải nén.
 2. Cài Sideloadly từ đúng trang của họ. Trên Windows cần thêm iTunes tải từ trang của Apple.
-3. Cắm iPhone, kéo tệp `1-LocaWay-Lite.ipa` vào Sideloadly, nhập Apple ID rồi bấm **Start**. Có tài khoản trả phí thì có thể dùng `LocaWay-Full.ipa`.
+3. Cắm iPhone, kéo tệp `1-LocaWay-Lite.ipa` vào Sideloadly, nhập Apple ID rồi bấm **Start**. Có tài khoản trả phí thì có thể dùng `LocaWay-Full.ipa`, nhưng **tệp này chưa được thử cài bằng Sideloadly**.
 4. Vẫn cắm cáp và mở khóa iPhone, mở tệp số 2, **LocaWay Setup**, và chờ tới khi báo đã ghép đôi xong. iPhone chạy iOS 27 trở lên có thể bỏ qua bước này và ghép đôi ngay trong app.
 5. Làm tiếp mục [Mở app lần đầu](#mở-app-lần-đầu).
 

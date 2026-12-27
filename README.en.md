@@ -10,6 +10,26 @@ An iPhone app that changes the location of the whole device: pick a place on the
 
 > **Download LocaWay only from this repository's Releases.** The pairing file is a key that controls your iPhone. Never send it to anyone, including people who claim to be LocaWay support.
 
+## Quick start
+
+For people with a free Apple ID. The first time takes about 15 to 30 minutes.
+
+1. **Download** `LocaWay-Windows.zip` or `LocaWay-Mac.zip` from [Releases](../../releases/latest) and unzip it.
+2. **Install the app:** connect the iPhone to the computer and use Sideloadly to install `1-LocaWay-Lite.ipa`.
+3. **Let it run:** on the iPhone, **Trust** your Apple ID and turn on **Developer Mode**.
+4. **Pair:** on iOS 17.4 to 26, open LocaWay Setup on the computer; on iOS 27 or later, pair on the iPhone itself.
+5. **Turn on the VPN:** in the app, tap **Add to WireGuard**, then turn on **LocaWay** in the WireGuard app.
+6. **Use it:** pick a place on the map and tap **Change Location**. Tap **Restore** when you are done.
+
+Every step explained: [guide for beginners](docs/GUIDE.en.md).
+
+**Four things to remember**
+
+- The app expires after **7 days**; this is normal. Install it again over the old one with the same Apple ID, and **don't delete the app**.
+- **Don't swipe LocaWay away** while the location is changed, or the iPhone returns to its real location.
+- Tap **Restore** when you are done, because navigation, Find My and emergency calls may use the wrong location.
+- Never send anyone your Apple ID password, pairing file or `LocaWay.conf`.
+
 ## Download
 
 You only need **one file**, from the [latest release](../../releases/latest):
@@ -42,7 +62,7 @@ If the assistant can't open links, send it the file [AGENTS.md](AGENTS.md). Assi
 | Account | Paid Apple Developer account, USD 99 a year | Any free Apple ID |
 | Works for | About 1 year, then reinstall | **7 days, then reinstall** |
 | VPN | Built in | Turned on in the free WireGuard app, or another VPN that loops back |
-| On 4G/5G only | Works | Needs Wi-Fi when connecting |
+| On 4G/5G only | Works; if it didn't connect earlier on Wi-Fi, turn on Airplane Mode for a few seconds | Needs Wi-Fi when connecting |
 | Tested on real devices | iOS 26.1 and 27.3 | iOS 26.1 |
 
 You need an iPhone on iOS 17.4 or later, a computer, and a cable that carries data.
@@ -89,7 +109,7 @@ You need [Sideloadly](https://sideloadly.io), third-party software that signs an
 
 1. Download `LocaWay-Windows.zip` or `LocaWay-Mac.zip` from [Releases](../../releases/latest) and unzip it.
 2. Install Sideloadly from its own website. On Windows you also need iTunes from Apple's website.
-3. Connect the iPhone, drag `1-LocaWay-Lite.ipa` into Sideloadly, enter your Apple ID and click **Start**. With a paid account you can use `LocaWay-Full.ipa` instead.
+3. Connect the iPhone, drag `1-LocaWay-Lite.ipa` into Sideloadly, enter your Apple ID and click **Start**. With a paid account you can use `LocaWay-Full.ipa` instead, but **installing that file with Sideloadly has not been tested**.
 4. With the cable still connected and the iPhone unlocked, open file number 2, **LocaWay Setup**, and wait until it says pairing is done. On iOS 27 or later you can skip this and pair inside the app.
 5. Continue with [First launch](#first-launch).
 

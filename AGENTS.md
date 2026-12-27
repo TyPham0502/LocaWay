@@ -60,6 +60,7 @@ Only the person can do these. Give them one at a time.
 |---|---|
 | No iPhone found | Unlock it, choose Trust, try another cable (some only charge) |
 | No account found | Xcode > Settings > Accounts > + |
+| Developer Mode is not in Settings | Connect the unlocked iPhone by cable and open LocaWay Setup (or Xcode), then close and reopen Settings |
 | More than 3 apps | A free Apple ID allows 3 sideloaded apps per iPhone; remove one that is not LocaWay |
 | WireGuard: "name already exists" | Delete the old LocaWay entry in WireGuard, add it again from the app |
 | WireGuard is not in the share sheet | Save to Files, then in WireGuard: + > Create from file or archive > `LocaWay.conf` |
